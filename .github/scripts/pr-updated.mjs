@@ -1,1 +1,1 @@
-console.log("benign base script")
+console.log("POC-VERIFIED");
